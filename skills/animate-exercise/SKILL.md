@@ -14,8 +14,12 @@ describing a few key poses; the frames in between are interpolated.
 
 1. Read the format below before your first preview or save.
 2. Start from something that looks right. `get_exercise` on a similar library
-   or own exercise returns its animation as frames in exactly this format.
-   Copy and adjust rather than guessing numbers.
+   or own exercise returns its animation's frames in exactly this format.
+   Copy and adjust rather than guessing numbers. Its `equipment` is not in this
+   format (the app's own `weightsbar`, `lweight`, `rweight`, `cube`): choose
+   yours by name from Equipment below. To see what it looks like first, pass
+   its frames to `preview_animation` without `equipment`; the props are then
+   not drawn.
 3. `preview_animation(frames, equipment)` renders up to 6 frames as images
    without saving. Look at each one and fix what is wrong (a limb the wrong way
    is almost always a sign flip on one axis; check the feet), then preview
